@@ -1,4 +1,4 @@
-# ggtreeDendro 1.17.1
+# ggtreeDendro 1.16.1
 
 + fix `autoplot()` methods for `hdbscan`, `hkmeans` and `dendro` objects that failed with `@` or coercion errors (2026-12-01, Tue)
 + skip `geom_line_cutree()` when a cut produces one group per leaf (2026-12-01, Tue)
